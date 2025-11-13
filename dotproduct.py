@@ -14,3 +14,5 @@ b = [int(input()) for _ in range(n)]
 
 result = dot_product(a, b)
 print("Dot Product =", result)
+
+# Your Buddy THis Side
